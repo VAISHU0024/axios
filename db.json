@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Vaishnavi",
+      "age": "19",
+      "city": "Coimbatore"
+    },
+    {
+      "id": "2",
+      "name": "Kavya",
+      "age": "20",
+      "city": "London"
+    },
+    {
+      "id": "3",
+      "name": "Yazhini",
+      "age": "20",
+      "city": "Thiruvarur"
+    },
+    {
+      "id": "4",
+      "name": "Diksha",
+      "age": "18",
+      "city": "Pollachi"
+    },
+    {
+      "id": "5",
+      "name": "Saranya",
+      "age": "21",
+      "city": "Karamadai"
+    },
+    {
+      "id": "6",
+      "name": "Dinesh",
+      "age": "21",
+      "city": "Annur"
+    },
+    {
+      "id": "7",
+      "name": "Gokul Raj",
+      "age": "20",
+      "city": "Sivakasi"
+    },
+    {
+      "id": "8",
+      "name": "Thiwisha",
+      "age": "19",
+      "city": "Banglore"
+    },
+    {
+      "id": "9",
+      "name": "Swetha",
+      "age": "25",
+      "city": "Sirumugai"
+    },
+    {
+      "name": "Moushi",
+      "age": "35",
+      "city": "Chennai",
+      "id": "10"
+    },
+    {
+      "id": "11",
+      "name": "Nivithra",
+      "age": "60",
+      "city": "Keelpaakam"
+    },
+    {
+      "id": "12",
+      "name": "Moh Arsath",
+      "age": "80",
+      "city": "Erode"
+    },
+    {
+      "id": "13",
+      "name": "Soundhar",
+      "age": "30",
+      "city": "Vilupuram"
+    },
+    {
+      "id": "14",
+      "name": "Preetish",
+      "age": "17",
+      "city": "Coimbatore"
+    },
+    {
+      "name": "Gowtham",
+      "age": "60",
+      "city": "BIT",
+      "id": "15"
+    }
+  ]
+}
